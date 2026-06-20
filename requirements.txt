@@ -1,0 +1,8 @@
+flask
+requests
+dnspython
+python-whois
+gunicorn
+pyopenssl
+cryptography
+discord.py

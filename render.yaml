@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: security-scanner-bot
+    env: python
+    buildCommand: apt-get update && apt-get install -y nmap && pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
